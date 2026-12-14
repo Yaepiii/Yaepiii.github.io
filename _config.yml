@@ -7,7 +7,8 @@
 
 # Site Settings
 title                    : "Yanpeng Jia (贾彦鹏)"
-description              : "I'm currently an algorithm engineer at JD.com."
+description              : "Algorithm engineer working on 4D Gaussian Splatting, generative reconstruction, and controllable synthetic data for autonomous driving."
+url                      : "https://yaepiii.github.io"
 repository               : "Yaepiii/Yaepiii.github.io"
 google_scholar_stats_use_cdn : true
 
@@ -23,11 +24,11 @@ baidu_site_verification  :  # get baidu_site_verification from https://ziyuan.ba
 author:
   name             : "Yanpeng Jia (贾彦鹏)"
   avatar           : "images/photo.jpg"
-  bio              : "X Research Department, JD Logistics"
+  bio              : "Algorithm Engineer · X Research Department, JD Logistics"
   location         : "Beijing, China"
   employer         : 
   pubmed           : 
-  googlescholar    :  # "https://scholar.google.com/citations?user=YOUR_GOOGLE_SCHOLAR_ID"
+  googlescholar    : "https://scholar.google.com/citations?user=DhtAFkwAAAAJ"
   email            : "yaepiii@126.com"
   researchgate     : "https://www.researchgate.net/profile/Yanpeng-Jia"
   uri              :
@@ -55,7 +56,7 @@ author:
   vine             :
   weibo            :
   xing             :
-  youtube          : ""
+  youtube          :
   wikipedia        :
 
 
