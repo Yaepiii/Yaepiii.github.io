@@ -20,7 +20,8 @@ redirect_from:
   <ul class="research-tags" aria-label="Research interests">
     <li>4D Gaussian Splatting</li>
     <li>World Models</li>
-    <li>Real-time Map Perception</li>
+    <li>Generative Diffusion Models</li>
+    <li>FeedForward Reconstruction</li>
     <li>LiDAR SLAM</li>
   </ul>
 </section>
