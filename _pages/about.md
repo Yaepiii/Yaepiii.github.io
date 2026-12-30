@@ -39,11 +39,11 @@ redirect_from:
     <div class="project-card__media">
       <div class="video-compare" data-video-compare style="--compare-position: 50%; --compare-ratio: 5 / 4;">
         <div class="video-compare__stage">
-          <video class="video-compare__video video-compare__video--after" data-compare-after muted loop playsinline autoplay preload="auto" aria-label="Video after JoyFixer restoration">
+          <video class="video-compare__video video-compare__video--after" data-compare-after muted loop playsinline autoplay preload="auto" aria-label="Video after our fixer model restoration">
             <source src="assets/videos/project-4dgs-nvs-after.mp4" type="video/mp4">
           </video>
           <div class="video-compare__before" data-compare-before-layer>
-            <video class="video-compare__video" data-compare-before muted loop playsinline autoplay preload="auto" aria-label="Original video before JoyFixer restoration">
+            <video class="video-compare__video" data-compare-before muted loop playsinline autoplay preload="auto" aria-label="Original video before restoration">
               <source src="assets/videos/project-4dgs-nvs-before.mp4" type="video/mp4">
             </video>
           </div>
@@ -52,10 +52,10 @@ redirect_from:
           <div class="video-compare__divider" aria-hidden="true">
             <span class="video-compare__handle"><i class="fas fa-chevron-left"></i><i class="fas fa-chevron-right"></i></span>
           </div>
-          <input class="video-compare__range" data-compare-range type="range" min="0" max="100" step="0.1" value="50" aria-label="Compare videos before and after JoyFixer restoration" aria-valuetext="50% original video, 50% edited video">
+          <input class="video-compare__range" data-compare-range type="range" min="0" max="100" step="0.1" value="50" aria-label="Compare videos before and after restoration" aria-valuetext="50% original video, 50% edited video">
         </div>
         <div class="video-compare__footer">
-          <span><i class="fas fa-exchange-alt" aria-hidden="true"></i> JoyFixer restoration comparison</span>
+          <span><i class="fas fa-exchange-alt" aria-hidden="true"></i> our fixer model restoration comparison</span>
           <button class="video-compare__toggle" data-compare-toggle type="button" aria-label="Pause comparison videos" aria-pressed="false">
             <i class="fas fa-pause" aria-hidden="true"></i><span>Pause</span>
           </button>
@@ -65,7 +65,7 @@ redirect_from:
     <div class="project-card__content">
       <p class="project-card__index">01 / Synthetic data for map perception</p>
       <h3>Geometry-Consistent Novel-View Synthesis for Autonomous Driving</h3>
-      <p>Developed an end-to-end 4DGS pipeline for JD autonomous vehicles and created <strong>JoyFixer</strong>, a diffusion-based restoration and refinement model that uses geometry, camera, and multi-view conditions to suppress artifacts and cross-camera haze in extrapolated views.</p>
+      <p>Developed an end-to-end 4DGS pipeline for JD autonomous vehicles and created <strong>our fixer model</strong>, a diffusion-based restoration and refinement model that uses geometry, camera, and multi-view conditions to suppress artifacts and cross-camera haze in extrapolated views.</p>
       <ul class="project-card__highlights">
         <li>Extended DriveStudio with fisheye-aware rendering, distortion-aware LiDAR supervision, road-specific Gaussian modeling, and robust rigid/non-rigid reconstruction.</li>
         <li>Introduced progressive novel-view training and built NVS Studio for data curation, trajectory editing, generation, and monitoring.</li>
@@ -109,7 +109,7 @@ redirect_from:
     <div class="project-card__content">
       <p class="project-card__index">02 / Long-tail data for 3D object detection</p>
       <h3>Controllable 4DGS Motion Editing for Rare Traffic Behaviors</h3>
-      <p>Built a controllable data engine for synthesizing creeping-motion scenarios with precisely defined positions and velocities. The workflow combines editable-actor mining, interactive trajectory authoring, 4DGS rendering, and JoyFixer refinement to improve speed estimation for rare but safety-critical behaviors.</p>
+      <p>Built a controllable data engine for synthesizing creeping-motion scenarios with precisely defined positions and velocities. The workflow combines editable-actor mining, interactive trajectory authoring, 4DGS rendering, and our fixer model refinement to improve speed estimation for rare but safety-critical behaviors.</p>
       <ul class="project-card__highlights">
         <li>Distilled motion primitives from 50+ real incidents and developed tools for selecting editable actors and authoring speed-consistent trajectories.</li>
         <li>Validated the data on both standard detection benchmarks and simulation replays derived from real accident cases.</li>
